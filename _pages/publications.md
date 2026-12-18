@@ -11,6 +11,8 @@ toc:
 
 ## Journals
 
+I am an MRI physicist and computational imaging scientist.  I have authored 21 publications, 9 of them as first author, spanning the full pipeline from novel radial sampling sequences to model-based and deep learning reconstructions, with a focus on fast, high-resolution diffusion, flow, and quantitative MRI.
+
 <ol reversed class="publication-list">
 
   <li>Glaser J#, <b>Tan Z</b>#, Hofmann A, Laun FB, Knoll F. <a href="https://doi.org/10.1002/mrm.70496">A deep nonlinear subspace modelling and reconstruction for diffusion-weighted imaging using variational auto-encoder</a>. <em>Magnetic Resonance in Medicine</em> 2026;96:2359-2369. (# Equal Contribution)</li>
